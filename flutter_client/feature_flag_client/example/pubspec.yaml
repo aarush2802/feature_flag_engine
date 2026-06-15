@@ -1,0 +1,14 @@
+name: feature_flag_example
+description: Example app demonstrating feature_flag_client package.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  feature_flag_client:
+    path: ../

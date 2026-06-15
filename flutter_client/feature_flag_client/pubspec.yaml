@@ -1,0 +1,19 @@
+name: feature_flag_client
+description: A Flutter client package for the self-hosted Feature Flag & Remote Config Engine.
+version: 1.0.0
+homepage: https://github.com/your-org/feature-flag-engine
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^2.4.5
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
